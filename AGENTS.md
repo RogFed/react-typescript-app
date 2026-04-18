@@ -6,12 +6,12 @@ You are an expert in React, TypeScript, JavaScript, Rsbuild, Biome, and web appl
 
 | Tool | Version | Role |
 |------|---------|------|
-| React | 19.2.4 | UI component library |
-| TypeScript | 6.0.2 | Static typing |
+| React | 19.2.5 | UI component library |
+| TypeScript | 6.0.3 | Static typing |
 | Rsbuild | 1.7.5 | Build tool & dev server (powered by Rspack) |
-| Biome | 2.4.10 | Formatter & linter |
-| Rstest | 0.8.4 | Test runner |
-| Bun | latest | Package manager & script runner |
+| Biome | 2.4.12 | Formatter & linter |
+| Rstest | 0.9.8 | Test runner |
+| Bun | 1.3.12 | Package manager & script runner |
 
 ## Project Structure
 
@@ -66,3 +66,6 @@ You are an expert in React, TypeScript, JavaScript, Rsbuild, Biome, and web appl
 
 - Always use exact versions (no `^` or `~`) for both `dependencies` and `devDependencies`.
 - Update all dependencies once a month.
+- After every dependency update, sync the **Tech Stack** table versions above to match `package.json` (and `bun --version` for Bun), and update the **Last updated** date below.
+
+<!-- Last updated: April 2026 -->
