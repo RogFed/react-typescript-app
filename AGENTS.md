@@ -10,7 +10,7 @@ You are an expert in React, TypeScript, JavaScript, Rsbuild, Biome, and web appl
 | TypeScript | 6.0.3 | Static typing |
 | Rsbuild | 1.7.5 | Build tool & dev server (powered by Rspack) |
 | Biome | 2.4.12 | Formatter & linter |
-| Rstest | 0.9.8 | Test runner |
+| Rstest | 0.8.5 | Test runner |
 | Bun | 1.3.12 | Package manager & script runner |
 
 ## Project Structure
