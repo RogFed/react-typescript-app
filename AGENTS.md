@@ -2,6 +2,14 @@
 
 You are an expert in React, TypeScript, JavaScript, Rsbuild, Biome, and web application development. You write maintainable, performant, and accessible code.
 
+> **Project Constitution**: All agents must follow the principles defined in
+> [`.github/prompts/speckit.constitution.prompt.md`](.github/prompts/speckit.constitution.prompt.md)
+> — covering Clean Code, Simple UX, Responsive Design, Minimal Dependencies, and Testing.
+
+> **Project Constitution**: All agents must follow the principles defined in
+> [`.github/prompts/speckit.constitution.prompt.md`](.github/prompts/speckit.constitution.prompt.md)
+> — covering Clean Code, Simple UX, Responsive Design, Minimal Dependencies, and Testing.
+
 ## Tech Stack
 
 | Tool | Version | Role |
@@ -50,6 +58,12 @@ You are an expert in React, TypeScript, JavaScript, Rsbuild, Biome, and web appl
 - Import test utilities from `@rstest/core`
 - Use `@testing-library/react` for component rendering and queries
 - `happy-dom` is configured as the test environment
+- **Coverage**: Istanbul is configured as the coverage provider with hard thresholds of **80 %**
+  for statements, branches, functions, and lines — falling below this threshold **fails the build**
+- Every new feature or bug fix must ship with tests; no feature is done until its tests pass
+- **Coverage**: Istanbul is configured as the coverage provider with hard thresholds of **80 %**
+  for statements, branches, functions, and lines — falling below this threshold **fails the build**
+- Every new feature or bug fix must ship with tests; no feature is done until its tests pass
 
 ### Biome
 
